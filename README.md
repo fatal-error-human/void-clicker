@@ -1,16 +1,33 @@
-# React + Vite
+# void_clicker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+a simulation of my internal state.
 
-Currently, two official plugins are available:
+## what is this?
+it is nothing.
+it is a void.
+you click. you scream.
+you buy voices to scream for you.
+you stare into the abyss until it stares back.
+you embrace entropy because order is a lie.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## how to play
+1. click 'SCREAM'
+2. accumulate despair
+3. purchase 'voices' to automate the suffering
+4. watch the numbers go up. they mean nothing.
+5. realize you are wasting your life.
 
-## React Compiler
+## play it here
+[enter the void](https://fatal-error-human.github.io/void-clicker/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## why?
+because i had to.
+because the voices wouldn't stop.
+because i am a fatal error.
 
-## Expanding the ESLint configuration
+## tech stack
+- react (reactive pain)
+- vite (fast pain)
+- despair (infinite loop)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+don't fork this. just let it die.
